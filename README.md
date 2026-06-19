@@ -14,4 +14,4 @@ A simple Python calculator project.
 - GitHub
 
 ## Author
-Nasam Kavys Sri
+Nasam Kavya Sri
